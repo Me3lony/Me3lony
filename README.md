@@ -1,6 +1,11 @@
-![Me3lony · Desktop software](assets/header.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.svg">
+  <img src="assets/header.svg" width="100%" alt="Me3lony · Desktop software">
+</picture>
 
 I build small Windows apps in C# and WPF. I like tools that let me check something at a glance and get back to work.
+
+![Windows · C# · .NET · WPF](assets/tech.svg)
 
 ## [PULSE](https://github.com/Me3lony/Pulse)
 
