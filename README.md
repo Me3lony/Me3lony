@@ -1,16 +1,13 @@
-## Hi there 👋
+![Me3lony · Desktop software](assets/header.svg)
 
-<!--
-**Me3lony/Me3lony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small Windows apps in C# and WPF. I like tools that let me check something at a glance and get back to work.
 
-Here are some ideas to get you started:
+## [PULSE](https://github.com/Me3lony/Pulse)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I wanted to see how much charge was left in my mouse, keyboard and headset without opening three different apps. PULSE puts those readings in a single desktop widget.
+
+[<img src="assets/pulse.png" width="346" alt="PULSE in horizontal mode with sample battery readings for a mouse, keyboard and headset">](https://github.com/Me3lony/Pulse/tree/main/assets/windows)
+
+The widget runs locally and keeps a history for each device. It's in **alpha**. Hardware support depends on what the device and its driver report.
+
+[Download for Windows x64](https://github.com/Me3lony/Pulse/releases) · [Device compatibility](https://github.com/Me3lony/Pulse/blob/main/docs/compatibility.md) · [На русском](https://github.com/Me3lony/Pulse/blob/main/README.ru.md)
